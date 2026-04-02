@@ -1,0 +1,53 @@
+{
+  "name": "@flarcos/http-message-signatures",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "RFC 9421 HTTP Message Signatures and RFC 9530 Content-Digest for Node.js — sign, verify, and digest HTTP requests with Ed25519",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "http-message-signatures",
+    "rfc9421",
+    "rfc9530",
+    "content-digest",
+    "ed25519",
+    "http-signatures",
+    "gnap",
+    "open-payments",
+    "interledger"
+  ],
+  "author": "flarcos",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flarcos/http-message-signatures"
+  },
+  "homepage": "https://github.com/flarcos/http-message-signatures#readme",
+  "bugs": {
+    "url": "https://github.com/flarcos/http-message-signatures/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "http-message-signatures": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
